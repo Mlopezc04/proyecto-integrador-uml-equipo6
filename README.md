@@ -42,7 +42,7 @@
 
 - **Modelado UML y ERD:** StarUML versión 5 (`.mdj` y exportaciones PNG)
 - **Documentación técnica (APA 7.ª edición):** Microsoft Word (`.docx`) y Excel (`.xlsx`)
-- **Persistencia de datos:** SQL DDL estándar para PostgreSQL 16 (3FN)
+- **Persistencia de datos:** SQL DDL estándar (3FN)
 - **Control de versiones y publicación:** GitHub (repositorio público)
 
 ## 5. Índice de Entregables del Repositorio
