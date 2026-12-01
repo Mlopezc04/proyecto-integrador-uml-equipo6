@@ -19,12 +19,24 @@
 
 ## 3. Integrantes y Roles Laborales (Equipo 6)
 
-Conforme a la sección 5 de la guía metodológica, las responsabilidades de los seis roles laborales se distribuyeron equitativamente entre los dos integrantes activos del Equipo 6, manteniendo revisiones cruzadas para garantizar la coherencia integral del modelo:
+### Integrantes del Equipo 6
 
-| Integrante | Carnet | Roles Laborales Asumidos | Documentos y Evidencias Entregadas |
+| Integrante | Carnet |
+| :--- | :--- |
+| **Marcelo Daniel López Cruz** | `25-0554-2025` |
+| **Luis Fernando Alas Minero** | `27-1044-2026` |
+| **William Alberto Alvarado Mejía** | `27-2589-2026` |
+
+### Distribución de Roles Laborales y Responsabilidades
+
+| Rol Laboral | Responsabilidad Clave | Carpeta GitHub | Integrante |
 | :--- | :--- | :--- | :--- |
-| **Marcelo Daniel López Cruz** | `25-0554-2025` | 1. Analista de Sistemas y Requisitos<br>2. Arquitecto de Software y Modelador UML<br>3. Responsable de Calidad, Integración y Documentación | • `01-analisis/01_Documento_Analisis_SIGAU_Equipo6.docx` (problema, alcance, 12 RF, 7 RNF, 10 RN, 12 CA) y `01_Matriz_Trazabilidad_SIGAU_Equipo6.xlsx`.<br>• Diagramas estructurales y arquitectónicos en StarUML 5 (`Clases`, `Paquetes`, `Componentes`, `Despliegue`) e integración del archivo fuente `02-modelo-uml/proyecto.mdj`.<br>• `05-validacion/05_Informe_Validacion_y_Calidad_SIGAU_Equipo6.docx` (4 decisiones de calidad y validación cruzada), `README.md`, estructura del repositorio y apoyo conjunto en `06-video/` y `07-presentacion/`. |
-| **Luis Fernando Alas Minero** | `27-1044-2026` | 1. Analista de Procesos e Interacciones<br>2. Diseñador de Datos y Persistencia<br>3. Scrum Master y Coordinador | • Diagramas de casos de uso y comportamiento en StarUML 5 (`Casos de Uso`, `Actividad`, `Secuencia`, `Comunicación`, `Máquina de Estados`) y exportaciones PNG en `02-modelo-uml/`.<br>• `03-persistencia/03_Persistencia_Modelo_Datos_SIGAU_Equipo6.docx` (modelo lógico 3FN, resolución N:M, diccionario de datos), Diagrama ERD y `03_script_ddl_sigau.sql`.<br>• `04-scrum/04_Evidencias_Scrum_SIGAU_Equipo6.docx` y `04_Tablero_Backlogs_Scrum_SIGAU_Equipo6.xlsx` (Product Backlog, 5 Sprint Backlogs, seguimiento y retrospectiva), más apoyo conjunto en `06-video/` y `07-presentacion/`. |
+| **Analista de Sistemas** | Requisitos y trazabilidad | `01-analisis/` | MARCELO DANIEL LOPEZ CRUZ |
+| **Arquitecto UML** | Clases y arquitectura modular | `02-modelo-uml/` | MARCELO DANIEL LOPEZ CRUZ |
+| **Analista de Procesos** | Flujos, secuencia y estados | `02-modelo-uml/` | LUIS FERNANDO ALAS MINERO |
+| **Diseñador de Datos** | ERD, diccionario y script SQL | `03-persistencia/` | LUIS FERNANDO ALAS MINERO |
+| **Scrum Master** | Backlogs y seguimiento ágil | `04-scrum/` | WILLIAM ALBERTO ALVARADO MEJÍA |
+| **Calidad e Integración** | Validación APA y repositorio | `05-validacion/` | WILLIAM ALBERTO ALVARADO MEJÍA |
 
 ## 4. Herramientas Utilizadas
 
@@ -64,6 +76,6 @@ El video obligatorio de exactamente 2 minutos que resume el problema, la soluci�
 
 ## 9. Resumen de Scrum y Conclusiones
 
-El desarrollo se gestionó mediante **5 Sprints** organizados en un Product Backlog de 15 historias/elementos técnicos (90 Story Points): Sprint 1 (Requisitos y Casos de Uso), Sprint 2 (Comportamiento UML), Sprint 3 (Estructura y Arquitectura), Sprint 4 (Persistencia y SQL) y Sprint 5 (Validación, Calidad, Video y Defensa). La distribución equilibrada en dos integrantes con revisiones cruzadas permitió mantener consistencia de nomenclatura y trazabilidad en cada incremento.
+El desarrollo se gestionó mediante **5 Sprints** organizados en un Product Backlog de 15 historias/elementos técnicos (90 Story Points): Sprint 1 (Requisitos y Casos de Uso), Sprint 2 (Comportamiento UML), Sprint 3 (Estructura y Arquitectura), Sprint 4 (Persistencia y SQL) y Sprint 5 (Validación, Calidad, Video y Defensa). La distribución de roles en tres integrantes con revisiones cruzadas permitió mantener consistencia de nomenclatura y trazabilidad en cada incremento.
 
 En conclusión, SIGAU demuestra que establecer primero requisitos verificables y una matriz de trazabilidad bidireccional permite construir modelos UML 2.5.1, una arquitectura modular desacoplada y una base de datos 3FN completamente coherentes entre sí, reduciendo riesgos técnicos antes de pasar a una eventual fase de implementación.
